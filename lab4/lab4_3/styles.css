@@ -1,0 +1,49 @@
+       /* Загальні стилі блоку */
+        div {
+            margin: 20px;
+            padding: 8px;
+            border: 5px solid gray;
+            background-color: rgba(255, 255, 0, 0.1);
+        }
+
+        /* Заголовок */
+        div h1 {
+            text-align: center;
+            text-transform: uppercase;
+            color: #4CAF50;
+        }
+
+        /* Абзац із форматуванням */
+        .text {
+            text-indent: 50px;
+            text-align: justify;
+            letter-spacing: 3px;
+        }
+
+        /* Гіперпосилання */
+        div a {
+            text-decoration: none;
+            color: #2196F3;
+        }
+
+        /* Сімейства шрифтів */
+        #arial {
+            font-family: Arial, sans-serif;
+        }
+
+        #lucida {
+            font-family: "Lucida Console", monospace;
+        }
+
+        #times {
+            font-family: "Times New Roman", serif;
+        }
+
+        /* Останній абзац */
+        #last {
+            font-family: "Times New Roman", serif;
+            font-style: italic;
+            font-size: 18px;
+            background-color: blue;
+            color: white;
+        }

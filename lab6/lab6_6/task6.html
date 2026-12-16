@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Завдання 6 — Window Object</title>
+  <link rel="stylesheet" href="task6.css">
+  <script src="task6.js" defer></script>
+</head>
+<body>
+  <div class="window-box">
+    <h1>Елементи роботи JavaScript з Window Object</h1>
+
+    <p>
+      Це демонстрація методів open та close з об'єктом windows, що викликаються JavaScript за допомогою кнопок.
+    </p>
+
+    <div class="url-row">
+      <label for="url-input">Введіть адресу сторінки, яку бажаєте відкрити:</label>
+      <input type="text" id="url-input" placeholder="https://example.com">
+    </div>
+
+    <p>
+      Натисніть першу кнопку, щоб відкрити нове вікно браузера, і натисніть другу кнопку, щоб закрити це вікно.
+    </p>
+
+    <div class="btn-row">
+      <button type="button" id="btn-open-win">Відкрий нове вікно</button>
+      <button type="button" id="btn-close-win">Закрий нове вікно</button>
+    </div>
+
+    <p id="confirm-status"></p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Лаба 7, Завдання 1 — Оцінка з балами</title>
+  <link rel="stylesheet" href="task1.css">
+  <script src="task1.js" defer></script>
+</head>
+<body>
+  <div class="grade-box">
+    <h1>Зареєструйте свою оцінку з балами</h1>
+
+    <form id="grade-form" action="https://www.w3schools.com/action_page.php" method="get">
+      <div class="field">
+        <label for="score-input">Введіть отримані бали:</label>
+        <input type="number" id="score-input" name="score" value="0" min="0" max="100">
+      </div>
+
+      <div class="field">
+        <label for="grade-output">Отримана оцінка:</label>
+        <input type="text" id="grade-output" name="grade" value="Немає оцінки" readonly>
+      </div>
+
+      <button type="submit" id="btn-submit">Відправити</button>
+    </form>
+  </div>
+</body>
+</html>

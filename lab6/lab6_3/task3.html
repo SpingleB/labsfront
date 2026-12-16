@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Завдання 3 — Об'єм циліндра</title>
+  <link rel="stylesheet" href="task3.css">
+  <script src="task3.js" defer></script>
+</head>
+<body>
+  <h2>Обчислення об'єму циліндра</h2>
+
+  <form id="cylinder-form">
+    <div class="field">
+      <label for="radius">Радіус:</label>
+      <input type="number" id="radius" step="any" min="0" required>
+    </div>
+
+    <div class="field">
+      <label for="height">Висота:</label>
+      <input type="number" id="height" step="any" min="0" required>
+    </div>
+
+    <div class="field">
+      <label for="volume">Об'єм циліндра:</label>
+      <input type="text" id="volume" readonly>
+    </div>
+  </form>
+</body>
+</html>

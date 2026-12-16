@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Користувачі</title>
+</head>
+<body>
+  <h1>Список користувачів</h1>
+
+  <form action="/add-user" method="POST">
+    <label for="name">Ім'я нового користувача:</label>
+    <input type="text" id="name" name="name" required>
+    <button type="submit">Додати</button>
+  </form>
+
+  <ul id="users-list"></ul>
+
+  <script>
+    async function loadUsers() {
+      const response = await fetch("/users");
+      const users = await response.json();
+      const list = document.getElementById("users-list");
+      list.innerHTML = "";
+
+      users.forEach((user) => {
+        const li = document.createElement("li");
+        li.textContent = `#${user.id}: ${user.name}`;
+        list.appendChild(li);
+      });
+    }
+
+    window.addEventListener("DOMContentLoaded", loadUsers);
+  </script>
+</body>
+</html>

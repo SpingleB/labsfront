@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Лаба 7, Завдання 2 — Тема та жанри</title>
+  <link rel="stylesheet" href="task2.css">
+  <script src="task2.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Вибір теми сторінки та музичних жанрів</h1>
+
+    <form id="music-form" action="https://www.w3schools.com/action_page.php" method="get">
+      <div class="theme-row">
+        <label for="theme-select"><strong>Виберіть кольорову тему:</strong></label>
+        <select id="theme-select" name="theme">
+          <option value="white" selected>White</option>
+          <option value="black">Black</option>
+          <option value="blue">Blue</option>
+          <option value="purple">Purple</option>
+          <option value="yellow">Yellow</option>
+          <option value="lime">Lime</option>
+        </select>
+      </div>
+
+      <fieldset class="genres-fieldset">
+        <legend><strong>Вибір музичних жанрів:</strong></legend>
+
+        <div class="field">
+          <label for="genres-select">Виберіть декілька жанрів музики:</label>
+          <select id="genres-select" name="genres" multiple size="4">
+            <option value="R&B">R&amp;B</option>
+            <option value="Jazz">Jazz</option>
+            <option value="Blues">Blues</option>
+            <option value="New Age">New Age</option>
+            <option value="Rock">Rock</option>
+            <option value="Pop">Pop</option>
+            <option value="Classical">Classical</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="selected-count">Вибрано жанрів:</label>
+          <input type="text" id="selected-count" name="selectedCount" value="0" readonly>
+        </div>
+
+        <button type="submit" id="btn-send">Відправити</button>
+      </fieldset>
+    </form>
+  </div>
+</body>
+</html>

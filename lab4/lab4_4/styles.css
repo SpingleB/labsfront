@@ -1,0 +1,72 @@
+body {
+  font-family: Georgia, serif;
+  font-size: 100%;
+  line-height: 1.75em;
+  background-color: azure;
+}
+
+#info {
+  background-color: aliceblue;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-weight: bold;
+  font-size: 2.25em;
+  color: olive;
+  text-shadow: .05em .05em .1em lightslategray;
+}
+
+#info p {
+  font-style: italic;
+  color: gray;
+}
+
+.label {
+  font-variant: small-caps;
+  font-weight: bold;
+  font-style: normal;
+}
+
+h2 {
+  text-transform: uppercase;
+  font-size: 1em;
+  letter-spacing: .5em;
+  color: olive;
+}
+
+h1, h2, #info {
+  text-align: center;
+}
+
+h2 + p {
+  text-align: center;
+  font-style: italic;
+}
+
+dt {
+  font-weight: bold;
+  color: sienna;
+}
+
+strong {
+  font-style: italic;
+}
+
+dt strong {
+  color: tomato;
+}
+
+span.price {
+  font-family: Georgia, serif;
+  font-style: italic;
+  color: gray;
+}
+
+.warning {
+  font-size: small;
+}
+
+p.warning, sup {
+  color: red;
+}

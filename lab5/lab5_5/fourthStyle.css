@@ -1,0 +1,73 @@
+body {
+    font-family: "Courier New", monospace;
+    margin: 20px;
+    line-height: 26px;
+    background-color: #000;
+    color: #84c754;
+}
+
+/* Заголовна частина */
+header {
+    color: #84c754;
+    padding: 15px;
+}
+
+/* Навігаційна панель */
+nav {
+    margin-bottom: 20px;
+}
+nav ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+nav ul li {
+    color: #84c754;
+    cursor: pointer;
+    margin-bottom: 5px;
+}
+nav ul li a {
+    text-decoration: none;
+    color: #84c754;
+}
+/* Активний елемент для Стилю 4 */
+nav ul li.active, nav ul li.active a {
+    font-weight: bold;
+    color: #fff;
+}
+nav ul li:hover a {
+    color: #84c754;
+    text-decoration: underline;
+}
+
+/* Основна колонка */
+main {
+    padding: 10px;
+}
+main a {
+    color: #84c754;
+}
+
+/* Сайд-бар */
+aside {
+    float: right;
+    width: 320px;
+    color: #fff;
+    padding: 10px;
+    line-height: 20px;
+    font-size: 80%;
+    border-radius: 4px;
+    border: 1px solid #fff;
+}
+
+/* Нижній колонтитул */
+footer {
+    clear: both;
+    color: #fff;
+    padding: 10px;
+    font-size: 70%;
+    line-height: 14px;
+    border-radius: 4px;
+    text-align: justify;
+    border: 1px solid #fff;
+    margin-top: 30px;
+}

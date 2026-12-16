@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="/lab1/icons/cat-svgrepo-com.svg" type="image/x-icon">
+    <title>Лабораторна робота 5</title>
+</head>
+<body>
+
+    <h1>Використання двовимірної сітки CSS Grid</h1>
+
+    <!-- Блок 1 -->
+    <section class="demo-section">
+        <h2>1. Базова сітка та об'єднання комірок</h2>
+
+        <p class="description">
+            Сітка складається з чотирьох колонок однакової відносної ширини.
+            Заголовок займає всі чотири колонки, а високий блок охоплює
+            два рядки за допомогою властивості grid-row: span 2.
+        </p>
+
+        <div class="basic-grid">
+            <div class="grid-item grid-header">
+                Заголовок — grid-column: span 4
+            </div>
+
+            <div class="grid-item grid-tall">
+                Високий блок<br>
+                grid-row: span 2
+            </div>
+
+            <div class="grid-item">Блок 2</div>
+            <div class="grid-item">Блок 3</div>
+            <div class="grid-item">Блок 4</div>
+            <div class="grid-item">Блок 5</div>
+            <div class="grid-item">Блок 6</div>
+        </div>
+    </section>
+
+    <!-- Блок 2 -->
+    <section class="demo-section">
+        <h2>2. Адаптивна сітка карток</h2>
+
+        <p class="description">
+            Функція repeat() разом з auto-fit і minmax() автоматично
+            визначає кількість колонок залежно від доступної ширини.
+            Мінімальна ширина кожної картки становить 180px.
+            Медіазапити для цієї сітки не потрібні.
+        </p>
+
+        <div class="cards-grid">
+
+            <div class="card">
+                <span class="card-number">01</span>
+                <h3>HTML</h3>
+                <p>
+                    HTML визначає структуру вебсторінки. За його допомогою
+                    створюють заголовки, абзаци, посилання, списки,
+                    таблиці та форми.
+                </p>
+            </div>
+
+            <div class="card">
+                <span class="card-number">02</span>
+                <h3>CSS</h3>
+                <p>
+                    CSS відповідає за оформлення сторінки: кольори,
+                    шрифти, відступи, розміри та розташування елементів.
+                    Grid допомагає створювати двовимірні макети.
+                </p>
+            </div>
+
+            <div class="card">
+                <span class="card-number">03</span>
+                <h3>JavaScript</h3>
+                <p>
+                    JavaScript додає інтерактивність. Він дозволяє
+                    обробляти події, змінювати вміст документа
+                    та взаємодіяти з користувачем.
+                </p>
+            </div>
+
+            <div class="card">
+                <span class="card-number">04</span>
+                <h3>CSS Grid</h3>
+                <p>
+                    CSS Grid керує рядками та колонками одночасно.
+                    Елементи можна розміщувати в певних областях,
+                    об'єднувати комірки та створювати складні макети.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Блок 3 -->
+    <section class="demo-section">
+        <h2>3. Макет сторінки з іменованими областями</h2>
+
+        <p class="description">
+            Властивість grid-template-areas задає структуру макета.
+            Кожен елемент підключається до відповідної області
+            за допомогою властивості grid-area.
+        </p>
+
+        <div class="page-grid">
+
+            <div class="page-header">
+                <h2 style="color: white; border: none; margin: 0;">
+                    Header — шапка сторінки
+                </h2>
+            </div>
+
+            <div class="page-sidebar">
+                <h3>Sidebar</h3>
+                <p>Бічна навігація</p>
+                <ul>
+                    <li>Головна</li>
+                    <li>Новини</li>
+                    <li>Статті</li>
+                    <li>Контакти</li>
+                </ul>
+            </div>
+
+            <div class="page-main">
+                <h3>Main — основний контент</h3>
+                <p>
+                    Це головна область вебсторінки, в якій розміщують
+                    основний текст, статті, зображення та інші матеріали.
+                </p>
+                <p>
+                    За допомогою CSS Grid основний контент може займати
+                    більше простору, ніж бічні панелі. Розташування
+                    визначається структурою іменованих областей.
+                </p>
+            </div>
+
+            <div class="page-extra">
+                <h3>Extra</h3>
+                <p>Додаткова інформація, реклама або корисні посилання.</p>
+            </div>
+
+            <div class="page-footer">
+                Footer — підвал сторінки
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        Лабораторна робота — використання CSS Grid
+    </footer>
+    
+</body>
+</html>

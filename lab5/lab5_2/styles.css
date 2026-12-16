@@ -1,0 +1,285 @@
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        /* Верхній та нижній колонтитули */
+        header, footer {
+            background-color: gray;
+            color: white;
+            padding: 15px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        /* Основна частина сторінки */
+        .layout::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        .sidebar {
+            float: left;
+            width: 12%;
+            padding: 15px;
+        }
+
+        .content {
+            float: left;
+            width: 88%;
+            padding: 15px;
+        }
+
+        /* Бічне меню */
+        .sidebar ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .sidebar li {
+            margin: 0;
+            padding: 0;
+        }
+
+        .sidebar a {
+            display: block;
+            background-color: #33b5e5;
+            color: white;
+            text-decoration: none;
+            padding: 8px;
+            margin: 4px 0;
+        }
+
+        .sidebar a:hover {
+            background-color: #0099cc;
+        }
+
+        h2 {
+            border-bottom: 2px solid #33b5e5;
+            padding-bottom: 5px;
+        }
+
+        section {
+            margin-bottom: 35px;
+        }
+
+        /* 1. Властивість float */
+        .float-example {
+            font-size: large;
+            margin-bottom: 25px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            overflow: auto;
+        }
+
+        .float-example img {
+            width: 170px;
+            height: auto;
+        }
+
+        .float-left img {
+            float: left;
+            margin: 0 15px 10px 0;
+        }
+
+        .float-right img {
+            float: right;
+            margin: 0 0 10px 15px;
+        }
+
+        .float-none img {
+            float: none;
+            margin: 0 10px 0 0;
+        }
+
+        /* 2. Скидання float */
+        .clear-demo {
+            margin-bottom: 25px;
+            border: 1px dashed #999;
+            padding: 5px;
+        }
+
+        .clear-demo::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        .clear-box {
+            float: left;
+            padding: 10px;
+            border: 3px solid;
+            min-width: 150px;
+            min-height: 60px;
+        }
+
+        .first {
+            background-color: #ffe0e0;
+            border-color: red;
+        }
+
+        .second {
+            background-color: #fff3cd;
+            border-color: orange;
+        }
+
+        .third {
+            background-color: #d4edda;
+            border-color: green;
+        }
+
+        .clear-left {
+            clear: left;
+        }
+
+        .demo-label {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        /* 3. Розташування блоків в ряд */
+        .row-demo {
+            margin-bottom: 25px;
+            border: 1px dashed #999;
+            padding: 5px;
+        }
+
+        .row-demo::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        .row-box {
+            float: left;
+            padding: 40px;
+            font-size: large;
+            font-weight: bold;
+        }
+
+        .red {
+            background-color: red;
+        }
+
+        .yellow {
+            background-color: yellow;
+        }
+
+        .green {
+            background-color: green;
+        }
+
+        .gray {
+            background-color: gray;
+        }
+
+        .equal-row .row-box {
+            width: 25%;
+            text-align: center;
+        }
+
+        /* 4. Властивість overflow */
+        .overflow-container::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        .overflow-box {
+            float: left;
+            width: 240px;
+            height: 83px;
+            background-color: coral;
+            border: 1px solid black;
+            margin: 10px;
+            padding: 5px;
+        }
+
+        .visible {
+            overflow: visible;
+        }
+
+        .hidden {
+            overflow: hidden;
+        }
+
+        .scroll {
+            overflow: scroll;
+        }
+
+        .auto {
+            overflow: auto;
+        }
+
+        /* 5. Властивість columns */
+        .columns-container {
+            columns: 2;
+            column-gap: 20px;
+        }
+
+        .column-box {
+            width: 100%;
+            border: 3px solid #4CAF50;
+            padding: 5px;
+            margin-bottom: 15px;
+            break-inside: avoid;
+            font-size: large;
+        }
+
+        .column-box img {
+            width: 170px;
+            height: auto;
+            float: right;
+            margin: 0 0 5px 5px;
+        }
+
+        .with-overflow {
+            overflow: auto;
+        }
+
+        @media (max-width: 800px) {
+            .sidebar {
+                width: 100%;
+            }
+
+            .content {
+                width: 100%;
+            }
+
+            .sidebar ul {
+                display: flex;
+                flex-wrap: wrap;
+            }
+
+            .sidebar li {
+                flex: 1 1 150px;
+            }
+
+            .columns-container {
+                columns: 1;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .row-box,
+            .equal-row .row-box {
+                width: 100%;
+                text-align: center;
+                padding: 20px;
+            }
+
+            .overflow-box {
+                float: none;
+                width: 100%;
+                margin: 10px 0;
+            }
+        }

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="/lab1/icons/cat-svgrepo-com.svg" type="image/x-icon">
+    <title>Лабораторна робота 5</title>
+</head>
+<body>
+    <header>
+    <h1>Керування взаємним розташуванням HTML-елементів</h1>
+</header>
+
+<div class="layout">
+
+    <aside class="sidebar">
+        <ul>
+            <li><a href="#float">Властивість float</a></li>
+            <li><a href="#clear">Скидання float</a></li>
+            <li><a href="#row">Розташування в ряд</a></li>
+            <li><a href="#overflow">Властивість overflow</a></li>
+            <li><a href="#columns">Властивість columns</a></li>
+        </ul>
+    </aside>
+
+    <main class="content">
+
+        <!-- Розділ 1 -->
+        <section id="float">
+            <h2>1. Властивість float</h2>
+
+            <h3>float: left</h3>
+            <div class="float-example float-left">
+                <img src="/lab5/imgs/img_forest.jpg" alt="Ліс">
+                Властивість float використовується для розташування елемента
+                з лівого або правого боку контейнера. Інший вміст, наприклад
+                текст, може обтікати такий елемент. Значення left розміщує
+                зображення ліворуч, а текст розташовується праворуч від нього
+                і продовжується нижче зображення. Цей спосіб часто застосовують
+                для оформлення статей, новин та інформаційних сторінок.
+                За допомогою float можна створювати прості макети та
+                керувати взаємним розташуванням зображень і тексту.
+            </div>
+
+            <h3>float: right</h3>
+            <div class="float-example float-right">
+                <img src="/lab5/imgs/img_forest.jpg" alt="Ліс">
+                Властивість float використовується для розташування елемента
+                з лівого або правого боку контейнера. Інший вміст, наприклад
+                текст, може обтікати такий елемент. Значення right розміщує
+                зображення праворуч, а текст обтікає його з лівого боку.
+                Коли текст доходить до нижнього краю зображення, він займає
+                всю доступну ширину контейнера. Таке оформлення допомагає
+                зробити вебсторінку зручною для читання та візуально
+                урізноманітнити подання інформації.
+            </div>
+
+            <h3>float: none</h3>
+            <div class="float-example float-none">
+                <img src="/lab5/imgs/img_forest.jpg" alt="Ліс">
+                Властивість float зі значенням none вимикає обтікання
+                зображення. У цьому випадку воно розміщується у звичайному
+                потоці документа, відповідно до інших CSS-властивостей.
+                Текст не обтікає зображення так, як при значеннях left
+                та right. Значення none є стандартним для більшості
+                елементів, якщо обтікання не було задане окремо.
+            </div>
+        </section>
+
+        <!-- Розділ 2 -->
+        <section id="clear">
+            <h2>2. Скидання float</h2>
+
+            <p>
+                У перших двох прикладах перші два блоки мають float: left.
+                У наступних прикладах демонструється дія clear: left.
+            </p>
+
+            <h3>Випадок 1. Без clear</h3>
+            <div class="clear-demo">
+                <div class="clear-box first">Перший блок</div>
+                <div class="clear-box second">Блок 2</div>
+                <div class="clear-box third">Блок 3</div>
+            </div>
+
+            <h3>Випадок 2. clear: left для другого блоку</h3>
+            <div class="clear-demo">
+                <div class="clear-box first">Перший блок</div>
+                <div class="clear-box second clear-left">Блок 2</div>
+                <div class="clear-box third">Блок 3</div>
+            </div>
+
+            <h3>Випадок 3. clear: left для другого та третього блоків</h3>
+            <div class="clear-demo">
+                <div class="clear-box first">Перший блок</div>
+                <div class="clear-box second clear-left">Блок 2</div>
+                <div class="clear-box third clear-left">Блок 3</div>
+            </div>
+        </section>
+
+        <!-- Розділ 3 -->
+        <section id="row">
+            <h2>3. Розташування в ряд</h2>
+
+            <h3>Перший ряд: float: left</h3>
+            <div class="row-demo">
+                <div class="row-box red">Блок 1</div>
+                <div class="row-box yellow">Блок 2</div>
+                <div class="row-box green">Блок 3</div>
+                <div class="row-box gray">Широкий блок</div>
+            </div>
+
+            <h3>Другий ряд: width: 25%</h3>
+            <div class="row-demo equal-row">
+                <div class="row-box red">Блок 1</div>
+                <div class="row-box yellow">Блок 2</div>
+                <div class="row-box green">Блок 3</div>
+                <div class="row-box gray">Широкий блок</div>
+            </div>
+        </section>
+
+        <!-- Розділ 4 -->
+        <section id="overflow">
+            <h2>4. Властивість overflow</h2>
+
+            <p>
+                Властивість overflow визначає, як слід поводитися контенту,
+                що виходить за межі елемента, в якому він розташований.
+            </p>
+
+            <div class="overflow-container">
+                <div class="overflow-box visible">
+                    <strong>visible</strong><br>
+                    Властивість overflow визначає, як слід поводитися контенту,
+                    що виходить за межі елемента, в якому він розташований;
+                    вона дозволяє керувати відображенням контенту за межами
+                    області видимості контейнера.
+                </div>
+
+                <div class="overflow-box hidden">
+                    <strong>hidden</strong><br>
+                    Властивість overflow визначає, як слід поводитися контенту,
+                    що виходить за межі елемента, в якому він розташований;
+                    вона дозволяє керувати відображенням контенту за межами
+                    області видимості контейнера.
+                </div>
+
+                <div class="overflow-box scroll">
+                    <strong>scroll</strong><br>
+                    Властивість overflow визначає, як слід поводитися контенту,
+                    що виходить за межі елемента, в якому він розташований;
+                    вона дозволяє керувати відображенням контенту за межами
+                    області видимості контейнера.
+                </div>
+
+                <div class="overflow-box auto">
+                    <strong>auto</strong><br>
+                    Властивість overflow визначає, як слід поводитися контенту,
+                    що виходить за межі елемента, в якому він розташований;
+                    вона дозволяє керувати відображенням контенту за межами
+                    області видимості контейнера.
+                </div>
+            </div>
+        </section>
+
+        <!-- Розділ 5 -->
+        <section id="columns">
+            <h2>5. Властивість columns</h2>
+
+            <p>
+                Властивість columns дозволяє розділити вміст контейнера
+                на дві колонки.
+            </p>
+
+            <div class="columns-container">
+
+                <div class="column-box">
+                    <strong>Без overflow</strong>
+                    <img src="/lab5/imgs/img_forest.jpg" alt="Ліс">
+                    Властивість float:right розміщує зображення праворуч
+                    від тексту. Без overflow контейнер не завжди враховує
+                    висоту плаваючого зображення під час визначення власної
+                    висоти. Через це межа контейнера може не охоплювати
+                    все зображення.
+                </div>
+
+                <div class="column-box with-overflow">
+                    <strong>З overflow</strong>
+                    <img src="/lab5/imgs/img_forest.jpg" alt="Ліс">
+                    Властивість overflow:auto створює контекст форматування
+                    для контейнера. Завдяки цьому контейнер враховує
+                    плаваюче зображення під час визначення власної висоти.
+                    Межа блоку охоплює зображення, тому результат
+                    відображається наочніше.
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+</div>
+
+<footer>
+    Для кращого вивчення матеріалу рекомендується змінювати розмір
+    вікна браузера
+</footer>
+
+
+</body>
+</html>

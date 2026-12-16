@@ -1,0 +1,134 @@
+body {
+  font-family: Georgia, serif;
+  font-size: 100%;
+  line-height: 1.75em;
+  margin: 0 15%;
+  background: url(blackgoose.png) no-repeat center 100px fixed #d2dc9d;
+}
+
+#info {
+  margin-top: 0;
+  padding: 3em 1em 2em 1em;
+  background:
+    url(purpledot.png) repeat-y left top,
+    url(purpledot.png) repeat-y right top,
+    url(gooseshadow.png) no-repeat 90% bottom,
+    rgba(255, 255, 255, .5);
+}
+
+#info ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#info ul li {
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:link {
+  color: #939;
+}
+
+a:visited {
+  color: #937393;
+}
+
+a:hover,
+a:focus {
+  color: #c700f2;
+  background-color: #fff;
+}
+
+a:active {
+  color: #ff00ff;
+  background-color: #fff;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-weight: bold;
+  font-size: 2.25em;
+  color: #939;
+  text-shadow: .05em .05em .1em lightslategray;
+}
+
+#info p {
+  font-style: italic;
+  color: gray;
+}
+
+.label {
+  font-variant: small-caps;
+  font-weight: bold;
+  font-style: normal;
+}
+
+h2 {
+  text-transform: uppercase;
+  font-size: 1em;
+  letter-spacing: .5em;
+  color: #c60;
+}
+
+h1, h2, #info {
+  text-align: center;
+}
+
+h2 + p {
+  text-align: center;
+  font-style: italic;
+}
+
+dt {
+  font-weight: bold;
+  color: sienna;
+}
+
+strong {
+  font-style: italic;
+}
+
+dt strong {
+  color: tomato;
+}
+
+span.price {
+  font-family: Georgia, serif;
+  font-style: italic;
+  color: gray;
+}
+
+.warning {
+  font-size: small;
+}
+
+p.warning, sup {
+  color: red;
+}
+
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 15%;
+  background: url(bullseye.png) repeat-y top center;
+  background-size: 100% auto;
+  z-index: -1;
+  pointer-events: none;
+}
+
+body::before {
+  left: 0;
+}
+
+body::after {
+  right: 0;
+}

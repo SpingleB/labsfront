@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="/lab1/icons/cat-svgrepo-com.svg" type="image/x-icon">
+    <title>Опитувальник</title>
+</head>
+<body>
+
+<h2>Опитувальник</h2>
+
+<form action="https://www.w3schools.com/action_page.php">
+    <fieldset style="width: 450px;">
+        <legend>Заповніть поля опитувальника:</legend>
+
+        <!-- Ім'я -->
+        <label>Повне ім'я:</label><br>
+        <input type="text" name="name" placeholder="Ім'я Прізвище"><br>
+
+        <!-- Пароль -->
+        <label>Пароль:</label><br>
+        <input type="password" name="password" placeholder="password"><br>
+
+        <!-- Дата народження -->
+        <label>Дата народження:</label><br>
+        <input type="date" name="birthdate"><br><br>
+
+        <!-- Стать -->
+        <fieldset>
+            <legend>Стать:</legend>
+
+            <input type="radio" name="gender" value="male" checked>
+            Чоловік<br>
+
+            <input type="radio" name="gender" value="female">
+            Жінка
+        </fieldset>
+
+        <br>
+
+        <!-- Повідомлення -->
+        <label>
+            Чи бажаєте отримувати повідомлення про новини:
+        </label><br>
+
+        <input type="checkbox" name="news" checked>
+        Так, я бажаю отримувати повідомлення про новини<br>
+
+        <!-- Кількість повідомлень -->
+        <label>
+            Яку кількість новин бажаєте отримувати у день:
+        </label>
+        <input type="number" name="count" min="1" max="8"><br>
+
+        <!-- Список тем -->
+        <label>Список тем:</label><br>
+
+        <select name="topics" multiple size="5">
+            <option>Тема 1</option>
+            <option>Тема 2</option>
+            <option>Тема 3</option>
+            <option>Тема 4</option>
+            <option>Тема 5</option>
+        </select><br>
+
+        <!-- Додаткова інформація -->
+        <label>Додаткова інформація користувача:</label><br>
+
+        <textarea name="info" rows="7" cols="30"
+                  placeholder="Немає інформації"></textarea><br>
+
+        <!-- Завантаження файлу -->
+        <label>Оберіть файл з зображенням:</label><br>
+
+        <input type="file" name="image" accept="image/*"><br><br>
+
+        <!-- Кнопки -->
+        <input type="submit" value="Надіслати">
+        <input type="reset" value="Очищення форми">
+
+    </fieldset>
+</form>
+
+</body>
+</html>

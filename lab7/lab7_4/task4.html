@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Лаба 7, Завдання 4 — Календар на вказаний місяць</title>
+  <link rel="stylesheet" href="task4.css">
+  <script src="task4.js" defer></script>
+</head>
+<body>
+  <div class="calendar-box">
+    <h1>Календар на вказаний місяць</h1>
+
+    <div class="controls">
+      <label for="month-input">Місяць:</label>
+      <input type="number" id="month-input" min="1" max="12" value="12">
+
+      <label for="year-input">Рік:</label>
+      <input type="number" id="year-input" min="1" max="9999" value="2022">
+    </div>
+
+    <div id="calendar-container"></div>
+  </div>
+</body>
+</html>

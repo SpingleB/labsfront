@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Лаба 7, Завдання 5 — Таблиця функцій та чат</title>
+  <link rel="stylesheet" href="task5.css">
+  <script src="task5.js" defer></script>
+</head>
+<body>
+  <div class="lab-box">
+    <h1>Приклад створення таблиці зі значеннями різних функцій</h1>
+
+    <div class="top-controls">
+      <label for="max-n-input">Введіть верхню межу цілих значень, що розглядаються:</label>
+      <input type="number" id="max-n-input" min="1" max="100" value="15">
+      <button type="button" id="btn-generate">Згенерувати таблицю</button>
+    </div>
+
+    <div class="main-layout">
+      <div class="table-section">
+        <h2>Таблиця зі значеннями функцій:</h2>
+        <div id="table-container"></div>
+      </div>
+
+      <div id="chat-area" class="chat-section"></div>
+    </div>
+  </div>
+</body>
+</html>

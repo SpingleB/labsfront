@@ -1,0 +1,73 @@
+body {
+    font-family: Verdana, sans-serif;
+    margin: 20px;
+    line-height: 26px;
+}
+
+/* Заголовна частина */
+header {
+    color: #84c754;
+    padding: 15px;
+}
+
+/* Навігаційна панель (горизонтальний блок зі списком) */
+nav {
+    width: 100%;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+nav ul li {
+    width: 165px;
+    float: left;
+    background-color: #555;
+    color: #fff;
+    list-style-type: none;
+    margin: 4px;
+    padding: 2px;
+    text-align: center;
+    cursor: pointer;
+}
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    display: block;
+}
+nav ul li:hover {
+    background-color: #999;
+}
+nav ul li:hover a {
+    color: #84c754;
+}
+/* Активний елемент для Стилю 3 */
+nav ul li.active {
+    background-color: #4CAF50;
+}
+
+/* Основна колонка */
+main {
+    clear: both;
+    padding: 10px;
+    color: #84c754;
+}
+
+/* Сайд-бар */
+aside {
+    background-color: #f1f1f1;
+    padding-left: 10px;
+    border: 1px solid #d4d4d4;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+/* Нижній колонтитул */
+footer {
+    padding: 10px;
+    font-size: 70%;
+    line-height: 14px;
+    text-align: justify;
+}

@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Веб-дизайн</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 100%;
+            border-collapse: collapse;
+            border: 1px solid gray;
+        }
+
+        .header {
+            height: 200px;
+        }
+
+        .header td {
+            border: 1px solid gray;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        .title {
+            width: 60%;
+            background-image: url("images/bgwebdesign.jpg");
+            background-size: cover;
+            background-position: center;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .logo {
+            width: 10%;
+        }
+
+        .logo img {
+            width: 100%;
+            height: auto;
+        }
+
+        .student {
+            width: 30%;
+            background-color: CadetBlue;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        .content {
+            padding: 0;
+        }
+
+        .content-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .content-table td {
+            vertical-align: top;
+            padding: 15px;
+        }
+
+        .side {
+            width: 20%;
+            background-color: #fff3e5;
+        }
+
+        .main {
+            width: 60%;
+            background-color: Aquamarine;
+            font-size: 14px;
+        }
+
+        .technologies {
+            width: 70%;
+            margin: 30px auto 0;
+            border-collapse: collapse;
+            background-color: #aaa;
+        }
+
+        .technologies caption {
+            caption-side: top;
+            text-align: center;
+            font-size: 14px;
+            margin-bottom: 3px;
+        }
+
+        .technologies td {
+            padding: 0;
+            border: none;
+            background-color: #aaa;
+        }
+
+        .technology-name {
+            width: 30%;
+            color: blue;
+            font-size: 16px;
+        }
+
+        .bar-cell {
+            width: 70%;
+        }
+
+        /* Вкладена таблиця з відсотками */
+.bar {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.bar td {
+    height: 14px;
+    padding: 0 5px;
+    font-size: 10px;
+    border: none;
+}
+
+/* HTML - 57% */
+.html-bar {
+    width: 57%;
+    background-color: Crimson;
+    color: white;
+    text-align: right;
+}
+
+.html-empty {
+    width: 43%;
+    background-color: #aaa;
+}
+
+/* CSS - 31% */
+.css-bar {
+    width: 31%;
+    background-color: DarkGreen;
+    color: white;
+    text-align: right;
+}
+
+.css-empty {
+    width: 69%;
+    background-color: #aaa;
+}
+
+/* JavaScript - 12% */
+.js-bar {
+    width: 12%;
+    background-color: DarkSlateBlue;
+    color: white;
+    text-align: right;
+}
+
+.js-empty {
+    width: 88%;
+    background-color: #aaa;
+}
+
+        .footer {
+            height: 30px;
+            background-color: AntiqueWhite;
+            text-align: right;
+            vertical-align: middle;
+            font-size: 12px;
+            padding-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <table class="container">
+
+        <tr class="header">
+
+            <td class="title">
+                Веб-дизайн
+            </td>
+
+            <td class="logo">
+                <img src="images/webdesign.png" alt="HTML CSS JavaScript">
+            </td>
+
+            <td class="student">
+                Корж<br>
+                Дмитро<br>
+            </td>
+
+        </tr>
+
+
+        <tr>
+            <td class="content" colspan="3">
+
+                <table class="content-table">
+
+                    <tr>
+
+                        <td class="side">
+                        </td>
+
+                        <td class="main">
+
+                            <p>
+                                Веб-дизайн – це галузь веб-розробки та різновид дизайну,
+                                до задач яких входить проєктування користувальницьких
+                                веб-інтерфейсів для сайтів або веб-застосунків.
+                            </p>
+
+                            <p>
+                                Веб-технологія – це сукупність методів та
+                                програмно-технічних засобів, інтегрованих з метою
+                                ефективного опрацювання веб-ресурсів, які знаходяться
+                                у веб-просторі.
+                            </p>
+
+                            <p>
+                                Розробка веб-сайту або веб-застосунку зазвичай
+                                зводиться до використання трьох основних технологій:
+                            </p>
+
+                            <ul>
+                                <li>HTML,</li>
+                                <li>CSS,</li>
+                                <li>JavaScript.</li>
+                            </ul>
+
+
+                            <table class="technologies">
+
+    <caption>
+        Внесок кожної з технологій в створення певної веб-сторінки
+    </caption>
+
+    <table style="width: 70%; margin: 30px auto 0; border-collapse: collapse; background-color: #aaa;">
+
+    <caption style="caption-side: top; text-align: center;">
+        Внесок кожної з технологій в створення певної веб-сторінки
+    </caption>
+
+    <!-- HTML -->
+    <tr>
+        <td style="width: 30%; color: blue; font-size: 16px;">
+            HTML
+        </td>
+
+        <td style="width: 70%; padding: 0;">
+
+            <!-- Вкладена таблиця -->
+            <table style="width: 100%;  border-collapse: collapse; table-layout: fixed;">
+                <tr>
+                    <td style="
+                        width: 57%;
+                        height: 14px;
+                        padding: 0 5px;
+                        background-color: Crimson;
+                        color: white;
+                        text-align: right;
+                        font-size: 10px;
+                    ">
+                        57%
+                    </td>
+
+                    <td style="
+                        width: 43%;
+                        height: 14px;
+                        padding: 0;
+                        background-color: #aaa;
+                    ">
+                    </td>
+                </tr>
+            </table>
+
+        </td>
+    </tr>
+
+
+    <!-- CSS -->
+    <tr>
+        <td style="width: 30%; color: blue; font-size: 16px;">
+            CSS
+        </td>
+
+        <td style="width: 70%; padding: 0;">
+
+            <!-- Вкладена таблиця -->
+            <table style="width: 100%; border-collapse: collapse; table-layout: fixed;">
+                <tr>
+                    <td style="
+                        width: 31%;
+                        height: 14px;
+                        padding: 0 5px;
+                        background-color: DarkGreen;
+                        color: white;
+                        text-align: right;
+                        font-size: 10px;
+                    ">
+                        31%
+                    </td>
+
+                    <td style="
+                        width: 69%;
+                        height: 14px;
+                        padding: 0;
+                        background-color: #aaa;
+                    ">
+                    </td>
+                </tr>
+            </table>
+
+        </td>
+    </tr>
+
+
+    <!-- JavaScript -->
+    <tr>
+        <td style="width: 30%; color: blue; font-size: 16px;">
+            JavaScript
+        </td>
+
+        <td style="width: 70%; padding: 0;">
+
+            <!-- Вкладена таблиця -->
+            <table style="width: 100%; border-collapse: collapse; table-layout: fixed;">
+                <tr>
+                    <td style="
+                        width: 12%;
+                        height: 14px;
+                        padding: 0 5px;
+                        background-color: DarkSlateBlue;
+                        color: white;
+                        text-align: right;
+                        font-size: 10px;
+                    ">
+                        12%
+                    </td>
+
+                    <td style="
+                        width: 88%;
+                        height: 14px;
+                        padding: 0;
+                        background-color: #aaa;
+                    ">
+                    </td>
+                </tr>
+            </table>
+
+        </td>
+    </tr>
+
+</table>
+
+                        </td>
+
+                        <td class="side">
+                        </td>
+
+                    </tr>
+
+                </table>
+
+            </td>
+        </tr>
+
+
+        <tr>
+            <td class="footer" colspan="3">
+                Корж
+            </td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
+</body>
+</html>

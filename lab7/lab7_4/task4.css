@@ -1,0 +1,55 @@
+body {
+  font-family: "Times New Roman", serif;
+  margin: 20px;
+}
+
+.calendar-box {
+  max-width: 680px;
+  border: 2px solid #5b84b1;
+  padding: 18px 22px;
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 28px;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 14px 0 18px 0;
+}
+
+.controls input {
+  width: 72px;
+  padding: 4px 6px;
+  font-size: 15px;
+}
+
+table.calendar-table {
+  border-collapse: collapse;
+  font-size: 16px;
+}
+
+table.calendar-table th,
+table.calendar-table td {
+  border: 1px solid #555555;
+  width: 36px;
+  height: 30px;
+  text-align: center;
+}
+
+table.calendar-table th {
+  font-weight: bold;
+}
+
+table.calendar-table td.day-cell {
+  cursor: pointer;
+}
+
+table.calendar-table td.important-date {
+  background-color: red;
+  color: white;
+  font-weight: bold;
+}

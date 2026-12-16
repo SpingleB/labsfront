@@ -1,0 +1,213 @@
+* {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            background-color: #f1f4f9;
+            color: #222;
+        }
+
+        h1 {
+            text-align: center;
+            color: #17365d;
+            margin-bottom: 35px;
+        }
+
+        h2 {
+            color: #17365d;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+
+        .demo-section {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #00000012;
+        }
+
+        .description {
+            line-height: 1.6;
+            color: #555;
+        }
+
+        /* 1. Гнучка навігаційна панель */
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            padding: 20px;
+            background-color: #243447;
+            color: white;
+            border-radius: 8px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .nav-links a:hover {
+            color: #58c4ff;
+        }
+
+        .login-button {
+            border: none;
+            padding: 10px 18px;
+            background-color: #3498db;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            white-space: nowrap;
+        }
+
+        .login-button:hover {
+            background-color: #217dbb;
+        }
+
+        /* 2. Вирівнювання та порядок */
+
+        .alignment-container {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            gap: 15px;
+            min-height: 220px;
+            padding: 20px;
+            background-color: #eaf4ff;
+            border: 2px dashed #8ab9e8;
+            border-radius: 8px;
+        }
+
+        .alignment-box {
+            width: 150px;
+            min-height: 100px;
+            padding: 20px;
+            text-align: center;
+            background-color: #3498db;
+            color: white;
+            border-radius: 8px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .alignment-box.special {
+            order: -1;
+            background-color: #e67e22;
+        }
+
+        /* 3. Адаптивна сітка карток */
+
+        .cards-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            align-items: stretch;
+        }
+
+        .card {
+            flex: 1 1 300px;
+            padding: 25px;
+            background-color: #f8f9fa;
+            border: 1px solid #d6dce2;
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: #2874a6;
+        }
+
+        .card p {
+            line-height: 1.6;
+        }
+
+        .card-button {
+            margin-top: auto;
+            align-self: flex-start;
+            padding: 10px 16px;
+            background-color: #2874a6;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+        }
+
+        /* Адаптивність */
+
+        @media (max-width: 750px) {
+            .navbar {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .alignment-container {
+                flex-wrap: wrap;
+            }
+
+            .alignment-box {
+                width: 130px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+
+            .demo-section {
+                padding: 15px;
+            }
+
+            .navbar {
+                flex-direction: column;
+            }
+
+            .nav-links {
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+
+            .alignment-container {
+                flex-direction: column;
+            }
+
+            .alignment-box {
+                width: 100%;
+            }
+        }

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="/lab1/icons/cat-svgrepo-com.svg" type="image/x-icon">
+    <title>Лабораторна робота 5</title>
+</head>
+<body>
+    <body>
+
+    <!-- Верхнє меню -->
+    <nav id="menu">
+        <ul>
+            <li><a class="home" href="#menu">Home</a></li>
+            <li><a href="#position">Position</a></li>
+            <li><a href="#floating">Floating</a></li>
+            <li><a href="#flex">Flex</a></li>
+            <li><a href="#z-index">Z-index</a></li>
+        </ul>
+    </nav>
+
+    <h1>Керування розташуванням та позиціонуванням HTML-елементів</h1>
+
+    <!-- Розділ Position -->
+    <section id="position">
+        <h2>1. Властивість position</h2>
+
+        <h3>Перший ряд блоків</h3>
+
+        <div class="position-stage">
+            <div class="position-box static-box">Static</div>
+            <div class="position-box relative-box">Relative</div>
+            <div class="position-box sticky-box">Sticky</div>
+            <div class="position-box absolute-box">Absolute</div>
+            <div class="position-box fixed-box">Fixed</div>
+        </div>
+
+        <div class="position-explanation">
+            <strong>Пояснення:</strong>
+            <ul>
+                <li><b>static</b> — звичайне розташування елемента в документі.</li>
+                <li><b>relative</b> — елемент можна змістити відносно його початкового місця.</li>
+                <li><b>sticky</b> — елемент поводиться як звичайний, але може закріплюватися під час прокручування.</li>
+                <li><b>absolute</b> — елемент вилучається зі звичайного потоку та позиціонується відносно відповідного предка.</li>
+                <li><b>fixed</b> — елемент закріплюється відносно вікна браузера та залишається на місці під час прокручування.</li>
+            </ul>
+            Для блока Fixed задано left: 780px, щоб відсунути його від лівого краю вікна й зменшити ймовірність перекриття інших блоків на широкому екрані. На вузьких екранах його положення змінюється за допомогою медіазапиту.
+        </div>
+
+        <h3>Другий ряд блоків</h3>
+
+        <p>
+            У цьому прикладі блоки розташовані в іншому порядку.
+            Для Relative задано left: 580px, а для Sticky — top: 0.
+            Зверніть увагу, як зміщення впливають на взаємне розташування.
+        </p>
+
+        <div class="position-stage second-stage">
+            <div class="position-box fixed-box">Fixed</div>
+            <div class="position-box absolute-box">Absolute</div>
+            <div class="position-box relative-box" style="left: 580px;">Relative</div>
+            <div class="position-box sticky-box" style="top: 0;">Sticky</div>
+            <div class="position-box static-box">Static</div>
+        </div>
+
+        <div class="position-explanation">
+            При position: relative блок зміщується на задану відстань, але початкове місце в потоці залишається за ним. Absolute не резервує місця у звичайному потоці. Fixed орієнтується на вікно браузера. Sticky може закріплюватися при прокручуванні, а Static залишається у звичайному потоці. Тому порядок HTML-елементів не завжди збігається з їхнім видимим розташуванням.
+        </div>
+    </section>
+
+    <!-- Розділ Floating -->
+    <section id="floating">
+        <h2>2. Властивість float</h2>
+
+        <p>
+            Властивість float дає змогу розмістити зображення зліва або справа,
+            дозволяючи іншим елементам обтікати його.
+        </p>
+
+        <div class="floating-gallery">
+            <img src="/lab5/imgs/img_terre.jpg" alt="Земля">
+            <img src="/lab5/imgs/img_lights.jpg" alt="Вогні">
+            <img src="/lab5/imgs/img_forest.jpg" alt="Ліс">
+        </div>
+    </section>
+
+    <!-- Розділ Flex -->
+    <section id="flex">
+        <h2>3. Гнучкий макет Flexbox</h2>
+
+        <div class="flex-container">
+
+            <div class="flex-cell">
+                <p><span class="dropcap">H</span>ere, the first letter of this text is embedded in a span element with the following parameters: a width of the span element is 0.7 of the current font size, the font-size of the span element is 400% and the line-height is 100%, the font of the letter in the span will be in "Algerian".</p>
+            </div>
+
+            <div class="flex-cell">
+                <p><span class="dropcap">Т</span>ут перша літера цього тексту розміщена в елементі span з такими параметрами: ширина елемента span становить 0,7 від поточного розміру шрифту, розмір шрифту елемента span дорівнює 400%, а висота рядка становить 100%. Для відображення буквиці використовується шрифт Algerian.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Розділ Z-index -->
+    <section id="z-index">
+        <h2>4. Властивість z-index</h2>
+
+        <p>
+            Властивість z-index визначає порядок накладання позиціонованих
+            елементів: елемент із більшим значенням зазвичай відображається
+            поверх елемента з меншим значенням.
+        </p>
+
+        <div class="z-stage">
+            <img class="z-image" src="/lab5/imgs/img_tree.png" alt="Дерево">
+
+            <div class="z-box1"></div>
+            <div class="z-box2"></div>
+            <div class="z-box3"></div>
+        </div>
+
+        <div class="position-explanation">
+            <strong>Пояснення результату:</strong>
+            <ul>
+                <li>Зображення має z-index: -2, тому розташовується позаду блоків із додатними значеннями z-index.</li>
+                <li>Перший блок має z-index: 1 та чорну рамку.</li>
+                <li>Третій блок має z-index: 2 та світло-зелений фон, тому перекриває перший блок там, де вони перетинаються.</li>
+                <li>Другий блок має z-index: 3 та сірий фон, тому відображається поверх блоків із z-index: 1 і z-index: 2.</li>
+            </ul>
+            Усі елементи позиціонуються всередині батьківського контейнера з position: relative. Це дозволяє задавати їхні координати за допомогою left і top.
+        </div>
+    </section>
+
+    <footer>
+        Лабораторна робота: керування розташуванням та позиціонуванням HTML-елементів
+    </footer>
+</body>
+</html>

@@ -1,0 +1,109 @@
+
+/* Загальні стилі сторінки */
+body {
+    margin: 0 15%;
+    background: #d2dc9d url("imgs/blackgoose.png")
+                no-repeat center 100px fixed;
+    position: relative;
+}
+
+/* Бокові панелі */
+body::before,
+body::after {
+    content: "";
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    width: 15%;
+    background: url("imgs/bullseye.png") center top / 100% auto repeat-y;
+    z-index: -1;
+}
+
+body::before {
+    left: 0;
+}
+
+body::after {
+    right: 0;
+}
+
+/* Основний блок */
+#info {
+    margin-top: 0;
+    padding: 3em 1em 2em;
+    background:
+        url("imgs/purpledot.png") left top repeat-y,
+        url("imgs/purpledot.png") right top repeat-y,
+        url("imgs/gooseshadow.png") 90% bottom no-repeat,
+        rgba(255, 255, 255, 0.5);
+}
+
+/* Заголовки */
+h1 {
+    text-align: center;
+    text-transform: uppercase;
+    color: #939;
+}
+
+h2 {
+    color: #c60;
+}
+
+/* Основний текст */
+.text {
+    text-indent: 50px;
+    text-align: justify;
+    letter-spacing: 3px;
+}
+
+/* Навігаційний список */
+#info ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Посилання */
+a {
+    text-decoration: none;
+}
+
+a:link {
+    color: #939;
+}
+
+a:visited {
+    color: #937393;
+}
+
+a:hover,
+a:focus {
+    color: #c700f2;
+    background-color: #fff;
+}
+
+a:active {
+    color: #ff00ff;
+    background-color: #fff;
+}
+
+/* Сімейства шрифтів */
+#arial {
+    font-family: Arial, sans-serif;
+}
+
+#lucida {
+    font-family: "Lucida Console", monospace;
+}
+
+#times {
+    font-family: "Times New Roman", serif;
+}
+
+#last {
+    font-family: "Times New Roman", serif;
+    font-style: italic;
+    font-size: 18px;
+    background-color: blue;
+    color: white;
+}

@@ -1,0 +1,43 @@
+       /* Заголовки першого та другого рівня */
+        h1, h2 {
+            color: #333;
+            background-color: lightyellow;
+            text-align: center;
+            padding: 10px;
+        }
+
+        /* Заголовок третього рівня */
+        h3 {
+            text-decoration: underline;
+        }
+
+        /* Абзаци */
+        p {
+            color: darkblue;
+            background-color: #f8f8f8;
+            text-align: justify;
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        /* Зображення */
+        img {
+            width: 210px;
+            margin: 10px;
+            border-radius: 20px;
+            float: left;
+        }
+
+        /* Блок з додатковою інформацією */
+        .info {
+            margin-left: 260px;
+            padding: 20px;
+            border: 2px solid #ccc;
+        }
+
+        /* Абзаци з класом text */
+        .text {
+            font-size: 14px;
+            color: black;
+            background-color: white;
+        }

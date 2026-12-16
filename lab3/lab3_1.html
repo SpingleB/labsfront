@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="/lab1/icons/cat-svgrepo-com.svg" type="image/x-icon">
+    <title>Лабораторні робота 3</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            outline: none;
+            box-sizing: border-box;
+            border: none;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            /* justify-content: space-around; */
+            background-color: #02012C;
+        }
+
+        .register1 {
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            justify-content: center;
+            background-color: #262540;
+            gap: 30px;
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 40px;
+
+            h1 {
+                color: #FFFFFF;
+                font-family: "Bricolage Grotesque", sans-serif;
+                font-optical-sizing: auto;
+                font-weight: 700;
+                font-style: normal;
+                font-variation-settings:
+                "wdth" 100;
+            }
+
+            p {
+                color: #FFFFFF;
+                font-family: "Bricolage Grotesque", sans-serif;
+                font-optical-sizing: auto;
+                font-weight: 700;
+                font-style: normal;
+                font-variation-settings:
+                "wdth" 100;
+            }
+
+            form {
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+                width: 100%;
+
+                    span {
+                    color: #FFFFFF;
+                    font-family: "Bricolage Grotesque", sans-serif;
+                    font-optical-sizing: auto;
+                    font-weight: 500;
+                    font-style: normal;
+                    font-variation-settings:
+                    "wdth" 100;
+                }
+
+                input {
+                    background-color: #D4D3D9;
+                    height: 35px;
+                    width: 60%;
+                    border-radius: 10px;
+                    padding: 5px 10px;
+                    border: transparent 3px solid;
+                    transition: border 0.3s ease;
+                    caret-color: #3C3B5E;
+                    font-family: "Bricolage Grotesque", sans-serif;
+                    font-optical-sizing: auto;
+                    font-weight: 700;
+                    font-style: normal;
+                    font-variation-settings:
+                    "wdth" 100;
+                    color: #3C3B5E;
+                }
+
+                input:focus {
+                    border: #02012C 3px solid;
+                }
+
+                button {
+                    background-color: #2B1B9C;
+                    padding: 10px 20px;
+                    color: #FFFFFF;
+                    font-family: "Bricolage Grotesque", sans-serif;
+                    font-optical-sizing: auto;
+                    font-weight: 600;
+                    font-style: normal;
+                    font-variation-settings:
+                    "wdth" 100;
+                    border-radius: 10px;
+                    cursor: pointer;
+                    width: 60%;
+                    height: 40px;
+                    transition: 0.3s ease;
+                }
+
+                button:active {
+                    transform: scale(0.9);
+                }
+
+            }
+        }
+
+        .register2 {
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            justify-content: center;
+            background-color: #262540;
+            gap: 30px;
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 40px;
+
+            p {
+                color: #FFFFFF;
+                font-family: "Bricolage Grotesque", sans-serif;
+                font-optical-sizing: auto;
+                font-weight: 700;
+                font-style: normal;
+                font-variation-settings:
+                "wdth" 100;
+            }
+
+            form {
+                display: flex;
+                flex-direction: column;
+                align-items: start;
+                width: 100%;
+                gap: 20px;
+                
+                legend {
+                color: #FFFFFF;
+                font-family: "Bricolage Grotesque", sans-serif;
+                font-optical-sizing: auto;
+                font-weight: 700;
+                font-style: normal;
+                font-variation-settings:
+                "wdth" 100;
+                font-size: 1.5rem;
+                }
+
+                fieldset {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: start;
+                    width: 100%;
+                    gap: 20px;
+
+                        label {
+                        color: #FFFFFF;
+                        font-family: "Bricolage Grotesque", sans-serif;
+                        font-optical-sizing: auto;
+                        font-weight: 500;
+                        font-style: normal;
+                        font-variation-settings:
+                        "wdth" 100;
+                    }
+
+                        input {
+                        background-color: #D4D3D9;
+                        height: 35px;
+                        width: 60%;
+                        border-radius: 10px;
+                        padding: 5px 10px;
+                        border: transparent 3px solid;
+                        transition: border 0.3s ease;
+                        caret-color: #3C3B5E;
+                        font-family: "Bricolage Grotesque", sans-serif;
+                        font-optical-sizing: auto;
+                        font-weight: 700;
+                        font-style: normal;
+                        font-variation-settings:
+                        "wdth" 100;
+                        color: #3C3B5E;
+                    }
+
+                    input:focus {
+                        border: #02012C 3px solid;
+                    }
+                    
+                    input:focus::placeholder {
+                        color: transparent;
+                    }
+                }
+
+                button {
+                    background-color: #2B1B9C;
+                    padding: 10px 20px;
+                    color: #FFFFFF;
+                    font-family: "Bricolage Grotesque", sans-serif;
+                    font-optical-sizing: auto;
+                    font-weight: 600;
+                    font-style: normal;
+                    font-variation-settings:
+                    "wdth" 100;
+                    border-radius: 10px;
+                    cursor: pointer;
+                    width: 60%;
+                    height: 40px;
+                    transition: 0.3s ease;
+                }
+
+                button:active {
+                    transform: scale(0.9);
+                }
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="register1">
+        <h1>Реєстрація в списку розсилки</h1>
+        <p>Приєднуйся до нашого списку розсилки</p>
+        <form action="https://www.w3schools.com/action_page.php">
+            <span>Повне ім'я</span>
+            <input type="text" name="1">
+            <span>е-мейл</span>
+            <input type="email" name="2">
+            <button>Підписатися</button>
+        </form>
+    </section>
+    <section class="register2">
+        <form action="https://www.w3schools.com/action_page.php" target="_blank" class="fomr2" method="post">
+            <legend>Форма для реєстрації в списку розсилки:</legend>
+            <p>Приєднуйся до нашого списку розсилки</p>
+            <fieldset>
+                <label for="name">Повне ім'я</label>
+                <input type="text" id="name" required placeholder="Ваше ім'я">
+            </fieldset>
+            <fieldset>
+                <label for="name">е-мейл</label>
+                <input type="email" id="name" required placeholder="Ваша пошта">
+            </fieldset>
+            <button>Підписатися</button>
+        </form>
+    </section>
+</body>
+</html>

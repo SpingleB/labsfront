@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="/lab1/icons/cat-svgrepo-com.svg" type="image/x-icon">
+    <title>Лабораторна робота 5</title>
+</head>
+<body>
+    <h1>Вивчення властивості display в CSS</h1>
+
+    <h2>1. Меню з display: block</h2>
+
+    <ul class="menu block-menu">
+        <li><a href="https://www.w3schools.com/html/">HTML</a></li>
+        <li><a href="https://www.w3schools.com/css/">CSS</a></li>
+        <li><a href="https://www.w3schools.com/js/">JavaScript</a></li>
+    </ul>
+
+    <h2>2. Меню з display: inline</h2>
+
+    <ul class="menu inline-menu">
+        <li><a href="https://www.w3schools.com/html/">HTML</a></li>
+        <li><a href="https://www.w3schools.com/css/">CSS</a></li>
+        <li><a href="https://www.w3schools.com/js/">JavaScript</a></li>
+    </ul>
+
+    <h2>3. Меню з display: inline-block</h2>
+
+    <ul class="menu inline-block-menu">
+        <li><a href="https://www.w3schools.com/html/">HTML</a></li>
+        <li><a href="https://www.w3schools.com/css/">CSS</a></li>
+        <li><a href="https://www.w3schools.com/js/">JavaScript</a></li>
+    </ul>
+
+    <h2>4. Вплив display на елементи span</h2>
+
+    <p class="example block-example">
+        Властивість display визначає, як елемент повинен бути відображений
+        на сторінці, та вказує на тип відображення елемента, який може мати
+        <span>значення</span><span>block</span>, inline, inline-block, none,
+        flex, grid і тому подібні.
+    </p>
+
+    <p class="example inline-example">
+        Властивість display визначає, як елемент повинен бути відображений
+        на сторінці, та вказує на тип відображення елемента, який може мати
+        <span>значення</span><span>block</span>, inline, inline-block, none,
+        flex, grid і тому подібні.
+    </p>
+
+    <p class="example inline-block-example">
+        Властивість display визначає, як елемент повинен бути відображений
+        на сторінці, та вказує на тип відображення елемента, який може мати
+        <span>значення</span><span>block</span>, inline, inline-block, none,
+        flex, grid і тому подібні.
+    </p>
+
+    <h2>5. Центрування зображення</h2>
+
+    <img src="/lab5/imgs/img_terre.jpg" alt="Зображення Землі" class="center-image">
+
+    <p class="image-caption">
+        Щоб відцентрувати зображення, слід зробити його блочним за допомогою
+        display: block та встановити для його відступів margin: auto
+    </p>
+
+    <h2>6. Різниця між display: none та visibility: hidden</h2>
+
+    <div class="images-container">
+
+        <div class="image-box" id="box1">
+            <img src="/lab5/imgs/img_terre.jpg" alt="Земля" id="image1">
+            <button onclick="document.getElementById('image1').style.display='none'">
+                Видалити
+            </button>
+        </div>
+
+        <div class="image-box" id="box2">
+            <img src="/lab5/imgs/img_lights.jpg" alt="Вогні" id="image2">
+            <button onclick="document.getElementById('image2').style.visibility='hidden'">
+                Приховати
+            </button>
+        </div>
+
+        <div class="image-box" id="box3">
+            <img src="/lab5/imgs/img_forest.jpg" alt="Ліс" id="image3">
+        </div>
+
+    </div>
+
+    <button class="reset-button" onclick="
+        document.getElementById('image1').style.display='block';
+        document.getElementById('image2').style.visibility='visible';
+    ">
+        Скинути все
+    </button>
+
+</body>
+</html>

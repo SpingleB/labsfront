@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="/lab1/icons/cat-svgrepo-com.svg" type="image/x-icon">
+    <title>Лабораторна робота 5</title>
+</head>
+
+<body>
+
+    <h1>Використання технології Flexbox в CSS</h1>
+
+    <!-- Блок 1 -->
+    <section class="demo-section">
+        <h2>1. Гнучка панель навігації</h2>
+
+        <p class="description">
+            За допомогою display: flex, justify-content: space-between
+            та align-items: center логотип, посилання і кнопку авторизації
+            розташовано в одному рядку. Властивість gap задає відстань
+            між посиланнями.
+        </p>
+
+        <nav class="navbar">
+            <div class="logo">MyWebsite</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Головна</a></li>
+                <li><a href="#services">Послуги</a></li>
+                <li><a href="#about">Про нас</a></li>
+                <li><a href="#contacts">Контакти</a></li>
+            </ul>
+
+            <button class="login-button" type="button">
+                Увійти
+            </button>
+        </nav>
+    </section>
+
+    <!-- Блок 2 -->
+    <section class="demo-section">
+        <h2>2. Вирівнювання та порядок елементів</h2>
+
+        <p class="description">
+            Властивість justify-content: space-around рівномірно розподіляє
+            вільний простір навколо елементів. Властивість align-items: center
+            вирівнює їх по центру поперечної осі. Для помаранчевого блока
+            встановлено order: -1, тому він відображається перед іншими
+            блоками незалежно від його позиції в HTML-коді.
+        </p>
+
+        <div class="alignment-container">
+            <div class="alignment-box">
+                Блок 1
+            </div>
+
+            <div class="alignment-box">
+                Блок 2
+            </div>
+
+            <div class="alignment-box special">
+                Блок 3 (order: -1)
+            </div>
+
+            <div class="alignment-box">
+                Блок 4
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок 3 -->
+    <section class="demo-section">
+        <h2>3. Адаптивна сітка карток</h2>
+
+        <p class="description">
+            Властивість flex-wrap: wrap дозволяє карткам переходити на новий
+            рядок, коли бракує місця. Скорочений запис flex: 1 1 300px
+            задає базову ширину 300px і дозволяє карткам збільшуватися
+            або зменшуватися. Картки в одному рядку мають однакову висоту,
+            навіть якщо обсяг тексту в них різний.
+        </p>
+
+        <div class="cards-container">
+
+            <div class="card">
+                <h3>HTML</h3>
+
+                <p>
+                    HTML — мова розмітки, яка визначає структуру вебсторінки.
+                    За допомогою HTML створюють заголовки, абзаци, посилання,
+                    зображення, списки, таблиці та форми.
+                </p>
+
+                <button class="card-button" type="button">
+                    Детальніше
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>CSS</h3>
+
+                <p>
+                    CSS використовується для оформлення вебсторінок.
+                    Він дозволяє задавати кольори, шрифти, відступи,
+                    розміри елементів і створювати адаптивні макети.
+                    Flexbox є одним із сучасних інструментів CSS
+                    для розташування елементів.
+                </p>
+
+                <button class="card-button" type="button">
+                    Детальніше
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>JavaScript</h3>
+
+                <p>
+                    JavaScript додає інтерактивність вебсторінкам.
+                    За його допомогою можна обробляти події, змінювати
+                    вміст сторінки, перевіряти форми та взаємодіяти
+                    з користувачем.
+                </p>
+
+                <button class="card-button" type="button">
+                    Детальніше
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        Лабораторна робота — використання технології Flexbox в CSS
+    </footer>
+
+</body>
+</html>
